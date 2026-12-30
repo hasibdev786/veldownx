@@ -47,9 +47,9 @@ VELDOWNX is a professional social media downloader with a black-and-white liquid
 
 ## عکس‌های برنامه / Screenshots
 
-| صفحهٔ اول | صفحهٔ اصلی | دانلودها | تنظیمات |
-|---|---|---|---|
-| <img src="screenshots/1-first.png" width="200" /> | <img src="screenshots/2-home.png" width="200" /> | <img src="screenshots/3-downloads.png" width="200" /> | <img src="screenshots/4-settings.png" width="200" /> |
+| صفحهٔ اول | صفحهٔ اصلی | کیفیت‌ها | دانلودها | تنظیمات |
+|---|---|---|---|---|
+| <img src="screenshots/1-first.png" width="200" /> | <img src="screenshots/2-home.png" width="200" /> | <img src="screenshots/3-quality.png" width="200" /> | <img src="screenshots/4-downloads.png" width="200" /> | <img src="screenshots/5-settings.png" width="200" /> |
 
 ## دانلود و نصب / Download & install
 
