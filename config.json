@@ -1,7 +1,7 @@
 {
   "enabled": true,
   "message": "برنامه موقتاً متوقف است. بعداً دوباره تلاش کنید.",
-  "latestVersionCode": 18,
+  "latestVersionCode": 19,
   "latestVersionName": "1.0",
   "apkUrl": "https://github.com/hasibdev786/veldownx/releases/download/v1.0/VELDOWNX.apk",
   "forceUpdate": false
