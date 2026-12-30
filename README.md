@@ -8,11 +8,11 @@
 
 Download videos and photos from social networks — fast, clean, professional.
 
-[![Android](https://img.shields.io/badge/Android-5.0%2B-black)](https://github.com/hasibdev786/hasdown/releases)
-[![Version](https://img.shields.io/badge/version-1.0-black)](https://github.com/hasibdev786/hasdown/releases)
+[![Android](https://img.shields.io/badge/Android-5.0%2B-black)](https://github.com/hasibdev786/veldownx/releases)
+[![Version](https://img.shields.io/badge/version-1.0-black)](https://github.com/hasibdev786/veldownx/releases)
 [![Developer](https://img.shields.io/badge/by-Hasib%20Developer-black)](#developer)
 
-[⬇ دانلود آخرین نسخه / Download latest](https://github.com/hasibdev786/hasdown/releases/latest)
+[⬇ دانلود آخرین نسخه / Download latest](https://github.com/hasibdev786/veldownx/releases/latest)
 
 </div>
 
@@ -53,11 +53,11 @@ VELDOWNX is a professional social media downloader with a black-and-white liquid
 
 ## دانلود و نصب / Download & install
 
-1. از بخش [Releases](https://github.com/hasibdev786/hasdown/releases/latest) فایل `VELDOWNX.apk` را دانلود کنید.
+1. از بخش [Releases](https://github.com/hasibdev786/veldownx/releases/latest) فایل `VELDOWNX.apk` را دانلود کنید.
 2. فایل را باز کنید و «نصب» را بزنید. اگر اندروید اجازهٔ نصب خواست، اجازه بدهید.
 3. برنامه را باز کنید، پیوند ویدیو را درج کنید؛ بررسی خودکار آغاز می‌شود.
 
-Download `VELDOWNX.apk` from [Releases](https://github.com/hasibdev786/hasdown/releases/latest), open it, and tap Install. Requires Android 5.0 or newer.
+Download `VELDOWNX.apk` from [Releases](https://github.com/hasibdev786/veldownx/releases/latest), open it, and tap Install. Requires Android 5.0 or newer.
 
 ## Developer
 
