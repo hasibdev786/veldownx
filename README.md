@@ -1,1 +1,72 @@
-# Hasdown
+<div align="center">
+
+<img src="assets/logo.jpg" width="140" alt="HASDOWN logo" />
+
+# HASDOWN
+
+**دانلود ویدیو از شبکه‌های اجتماعی**
+
+Download videos and photos from social networks — fast, clean, professional.
+
+[![Android](https://img.shields.io/badge/Android-5.0%2B-black)](https://github.com/hasibdev786/hasdown/releases)
+[![Version](https://img.shields.io/badge/version-6.9-black)](https://github.com/hasibdev786/hasdown/releases)
+[![Developer](https://img.shields.io/badge/by-Hasib%20Developer-black)](#developer)
+
+[⬇ دانلود آخرین نسخه / Download latest](https://github.com/hasibdev786/hasdown/releases/latest)
+
+</div>
+
+---
+
+## دربارهٔ برنامه
+
+HASDOWN یک دانلودر حرفه‌ای برای شبکه‌های اجتماعی است؛ با دیزاین شیشه‌ای سیاه‌وسفید، پس‌زمینهٔ موج مگنت و انیمیشن آغاز با صدا.
+
+HASDOWN is a professional social media downloader with a black-and-white liquid-glass design, magnetic-wave background, and a branded splash animation with sound.
+
+## شبکه‌های پشتیبانی‌شده / Supported networks
+
+- Facebook — فیسبوک
+- YouTube — یوتیوب
+- TikTok — تیک‌تاک
+- Instagram — انستاگرام
+- Snapchat — سنپ‌چت
+- Pinterest — پینترست (ویدیو و عکس)
+
+## امکانات / Features
+
+- بررسی سریع پیوند و نمایش کیفیت‌ها از کمترین تا کیفیت ویدیو (144p تا 1080p)
+- ذخیره در گالری یا داخل خود برنامه
+- درصد دانلود زنده داخل برنامه و در اعلان، با گزینهٔ «قطع دانلود»
+- دانلود در پس‌زمینه هنگام خروج از برنامه
+- پخش ویدیو و نمایش عکس داخل برنامه
+- بروزرسانی مستقیم داخل برنامه، بدون رفتن به جای دیگر
+- سه زبان: فارسی، English، پښتو
+- حالت تاریک و روشن و پس‌زمینه‌های متحرک
+- سازگار با اندروید ۵ تا جدیدترین نسخه
+
+## عکس‌های برنامه / Screenshots
+
+| صفحهٔ اول | صفحهٔ اصلی | دانلودها | تنظیمات |
+|---|---|---|---|
+| <img src="screenshots/1-first.png" width="200" /> | <img src="screenshots/2-home.png" width="200" /> | <img src="screenshots/3-downloads.png" width="200" /> | <img src="screenshots/4-settings.png" width="200" /> |
+
+## دانلود و نصب / Download & install
+
+1. از بخش [Releases](https://github.com/hasibdev786/hasdown/releases/latest) فایل `HASDOWN.apk` را دانلود کنید.
+2. فایل را باز کنید و «نصب» را بزنید. اگر اندروید اجازهٔ نصب خواست، اجازه بدهید.
+3. برنامه را باز کنید، پیوند ویدیو را وارد کنید و «بررسی پیوند» را بزنید.
+
+Download `HASDOWN.apk` from [Releases](https://github.com/hasibdev786/hasdown/releases/latest), open it, and tap Install. Requires Android 5.0 or newer.
+
+## Developer
+
+**Hasib Developer** — برنامه‌نویس ساخت اپلیکیشن و ربات‌ها
+
+- TikTok: [@hasibdev](https://www.tiktok.com/@hasibdev)
+- Instagram: [@hasib_developer786](https://www.instagram.com/hasib_developer786)
+- WhatsApp Channel: [HASDOWN](https://whatsapp.com/channel/0029VbDixB8IN9ihKFMMMR0i)
+
+---
+
+<div align="center">© Hasib Developer — All rights reserved.</div>
