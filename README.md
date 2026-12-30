@@ -1,15 +1,15 @@
 <div align="center">
 
-<img src="assets/logo.jpg" width="140" alt="HASDOWN logo" />
+<img src="assets/logo.jpg" width="140" alt="VELDOWNX logo" />
 
-# HASDOWN
+# VELDOWNX
 
 **دانلود ویدیو از شبکه‌های اجتماعی**
 
 Download videos and photos from social networks — fast, clean, professional.
 
 [![Android](https://img.shields.io/badge/Android-5.0%2B-black)](https://github.com/hasibdev786/hasdown/releases)
-[![Version](https://img.shields.io/badge/version-6.9-black)](https://github.com/hasibdev786/hasdown/releases)
+[![Version](https://img.shields.io/badge/version-1.0-black)](https://github.com/hasibdev786/hasdown/releases)
 [![Developer](https://img.shields.io/badge/by-Hasib%20Developer-black)](#developer)
 
 [⬇ دانلود آخرین نسخه / Download latest](https://github.com/hasibdev786/hasdown/releases/latest)
@@ -20,9 +20,9 @@ Download videos and photos from social networks — fast, clean, professional.
 
 ## دربارهٔ برنامه
 
-HASDOWN یک دانلودر حرفه‌ای برای شبکه‌های اجتماعی است؛ با دیزاین شیشه‌ای سیاه‌وسفید، پس‌زمینهٔ موج مگنت و انیمیشن آغاز با صدا.
+VELDOWNX یک دانلودر حرفه‌ای برای شبکه‌های اجتماعی است؛ با دیزاین شیشه‌ای سیاه‌وسفید، پس‌زمینهٔ شیشه‌ای Obsidian و انیمیشن آغاز با صدا.
 
-HASDOWN is a professional social media downloader with a black-and-white liquid-glass design, magnetic-wave background, and a branded splash animation with sound.
+VELDOWNX is a professional social media downloader with a black-and-white liquid-glass design, static Obsidian glass background, and a branded splash animation with sound.
 
 ## شبکه‌های پشتیبانی‌شده / Supported networks
 
@@ -35,14 +35,14 @@ HASDOWN is a professional social media downloader with a black-and-white liquid-
 
 ## امکانات / Features
 
-- بررسی سریع پیوند و نمایش کیفیت‌ها از کمترین تا کیفیت ویدیو (144p تا 1080p)
+- بررسی سریع پیوند و نمایش کیفیت‌ها از کمترین تا کیفیت ویدیو (144p تا 2160p 4K)
 - ذخیره در گالری یا داخل خود برنامه
 - درصد دانلود زنده داخل برنامه و در اعلان، با گزینهٔ «قطع دانلود»
 - دانلود در پس‌زمینه هنگام خروج از برنامه
 - پخش ویدیو و نمایش عکس داخل برنامه
 - بروزرسانی مستقیم داخل برنامه، بدون رفتن به جای دیگر
 - سه زبان: فارسی، English، پښتو
-- حالت تاریک و روشن و پس‌زمینه‌های متحرک
+- حالت تاریک و روشن و پس‌زمینهٔ شیشه‌ای ثابت
 - سازگار با اندروید ۵ تا جدیدترین نسخه
 
 ## عکس‌های برنامه / Screenshots
@@ -53,11 +53,11 @@ HASDOWN is a professional social media downloader with a black-and-white liquid-
 
 ## دانلود و نصب / Download & install
 
-1. از بخش [Releases](https://github.com/hasibdev786/hasdown/releases/latest) فایل `HASDOWN.apk` را دانلود کنید.
+1. از بخش [Releases](https://github.com/hasibdev786/hasdown/releases/latest) فایل `VELDOWNX.apk` را دانلود کنید.
 2. فایل را باز کنید و «نصب» را بزنید. اگر اندروید اجازهٔ نصب خواست، اجازه بدهید.
-3. برنامه را باز کنید، پیوند ویدیو را وارد کنید و «بررسی پیوند» را بزنید.
+3. برنامه را باز کنید، پیوند ویدیو را درج کنید؛ بررسی خودکار آغاز می‌شود.
 
-Download `HASDOWN.apk` from [Releases](https://github.com/hasibdev786/hasdown/releases/latest), open it, and tap Install. Requires Android 5.0 or newer.
+Download `VELDOWNX.apk` from [Releases](https://github.com/hasibdev786/hasdown/releases/latest), open it, and tap Install. Requires Android 5.0 or newer.
 
 ## Developer
 
@@ -65,7 +65,7 @@ Download `HASDOWN.apk` from [Releases](https://github.com/hasibdev786/hasdown/re
 
 - TikTok: [@hasibdev](https://www.tiktok.com/@hasibdev)
 - Instagram: [@hasib_developer786](https://www.instagram.com/hasib_developer786)
-- WhatsApp Channel: [HASDOWN](https://whatsapp.com/channel/0029VbDixB8IN9ihKFMMMR0i)
+- WhatsApp Channel: [VELDOWNX](https://whatsapp.com/channel/0029VbDixB8IN9ihKFMMMR0i)
 
 ---
 
