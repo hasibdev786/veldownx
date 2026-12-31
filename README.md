@@ -59,6 +59,8 @@ VELDOWNX is a professional social media downloader with a black-and-white liquid
 
 Download `VELDOWNX.apk` from [Releases](https://github.com/hasibdev786/veldownx/releases/latest), open it, and tap Install. Requires Android 5.0 or newer.
 
+**PC (Windows) - version 1:** Download [VELDOWNX-PC-Setup.exe](https://github.com/hasibdev786/veldownx/releases/download/v1.0/VELDOWNX-PC-Setup.exe). Open it and follow the setup.
+
 ## Developer
 
 **Hasib Developer** — برنامه‌نویس ساخت اپلیکیشن و ربات‌ها
